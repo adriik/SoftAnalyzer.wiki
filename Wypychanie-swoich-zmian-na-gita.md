@@ -4,6 +4,7 @@
 4. Team -> Switch to -> New Branch -> Nazwij ją po ludzku :)
 5. wykonujesz jakieś edycje w kodzie
 
+PS. Nowy Branch zawsze róbcie bedąc na master.
 
 Wrzucenie zmian na Github:
 1. Otworzenie widoku Git staging
